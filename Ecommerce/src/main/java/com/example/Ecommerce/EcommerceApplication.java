@@ -16,14 +16,14 @@ public class EcommerceApplication {
 				.load();
 
 		// Set ALL env variables as system properties
-		dotenv.entries().forEach(entry ->
-				System.setProperty(entry.getKey(), entry.getValue())
-		);
+		dotenv.entries().forEach(entry -> System.setProperty(entry.getKey(), entry.getValue()));
 
 		// Debug - check if PORT is loaded
-		System.out.println("PORT = " + System.getProperty("PORT"));
+		System.out.println("PORT = "+System.getProperty("PORT"));
+
 
 		SpringApplication.run(EcommerceApplication.class, args);
+
 	}
 
 }
